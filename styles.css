@@ -1,6 +1,7 @@
 .loader-spinner {
   border: 305px solid rgba(17, 17, 17, 0.99);
-  border-top: 305px solid rgba(17, 17, 17, 0.9);;
+  border-top: 305px solid rgba(17, 17, 17, 0.9);
+  ;
   border-radius: 50%;
   width: 150px;
   height: 150px;
@@ -9,21 +10,27 @@
 }
 
 .loader-overlay {
-  display:none;
-  position:absolute;
-  top:-5px;
-  left:0;
-  width:100%;
-  height:100%;
-  z-index:10;
-  align-items:center;
-  justify-content:center;
+  display: none;
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
 }
+
 html {
   line-height: 1.15;
   -ms-text-size-adjust: 100%;
@@ -34,7 +41,12 @@ body {
   margin: 0;
 }
 
-article, aside, footer, header, nav, section {
+article,
+aside,
+footer,
+header,
+nav,
+section {
   display: block;
 }
 
@@ -43,7 +55,9 @@ h1 {
   margin: 0.67em 0;
 }
 
-figcaption, figure, main {
+figcaption,
+figure,
+main {
   display: block;
 }
 
@@ -75,18 +89,22 @@ abbr[title] {
   border-bottom: none;
   text-decoration: underline;
   -webkit-text-decoration: underline dotted;
-          text-decoration: underline dotted;
+  text-decoration: underline dotted;
 }
 
-b, strong {
+b,
+strong {
   font-weight: inherit;
 }
 
-b, strong {
+b,
+strong {
   font-weight: bolder;
 }
 
-code, kbd, samp {
+code,
+kbd,
+samp {
   font-family: monospace, monospace;
   font-size: 1em;
 }
@@ -104,7 +122,8 @@ small {
   font-size: 80%;
 }
 
-sub, sup {
+sub,
+sup {
   font-size: 75%;
   line-height: 0;
   position: relative;
@@ -119,7 +138,8 @@ sup {
   top: -0.5em;
 }
 
-audio, video {
+audio,
+video {
   display: inline-block;
 }
 
@@ -136,31 +156,46 @@ svg:not(:root) {
   overflow: hidden;
 }
 
-button, input, optgroup, select, textarea {
+button,
+input,
+optgroup,
+select,
+textarea {
   font-family: sans-serif;
   font-size: 100%;
   line-height: 1.15;
   margin: 0;
 }
 
-button, input {
+button,
+input {
   overflow: visible;
 }
 
-button, select {
+button,
+select {
   text-transform: none;
 }
 
-button, html [type=button], [type=reset], [type=submit] {
+button,
+html [type=button],
+[type=reset],
+[type=submit] {
   -webkit-appearance: button;
 }
 
-button::-moz-focus-inner, [type=button]::-moz-focus-inner, [type=reset]::-moz-focus-inner, [type=submit]::-moz-focus-inner {
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
   border-style: none;
   padding: 0;
 }
 
-button:-moz-focusring, [type=button]:-moz-focusring, [type=reset]:-moz-focusring, [type=submit]:-moz-focusring {
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
   outline: 1px dotted ButtonText;
 }
 
@@ -186,12 +221,14 @@ textarea {
   overflow: auto;
 }
 
-[type=checkbox], [type=radio] {
+[type=checkbox],
+[type=radio] {
   box-sizing: border-box;
   padding: 0;
 }
 
-[type=number]::-webkit-inner-spin-button, [type=number]::-webkit-outer-spin-button {
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
   height: auto;
 }
 
@@ -200,7 +237,8 @@ textarea {
   outline-offset: -2px;
 }
 
-[type=search]::-webkit-search-cancel-button, [type=search]::-webkit-search-decoration {
+[type=search]::-webkit-search-cancel-button,
+[type=search]::-webkit-search-decoration {
   -webkit-appearance: none;
 }
 
@@ -209,7 +247,8 @@ textarea {
   font: inherit;
 }
 
-details, menu {
+details,
+menu {
   display: block;
 }
 
@@ -242,7 +281,9 @@ html {
   box-sizing: border-box;
 }
 
-*, *:before, *:after {
+*,
+*:before,
+*:after {
   box-sizing: inherit;
 }
 
@@ -264,20 +305,30 @@ html {
   src: url(/fonts/Boldonse/Boldonse-Regular.ttf) format("truetype");
   font-display: swap;
 }
+
 @font-face {
   font-family: "Stint Ultra Extended";
   src: url(/fonts/Oranienbaum/Oranienbaum-Regular.ttf) format("truetype");
   font-display: swap;
 }
+
 * {
   font-size: 18px;
 }
 
-body, header, footer, button, select, a {
+body,
+header,
+footer,
+button,
+select,
+a {
   color: #282b2c;
 }
 
-body, button, input, select {
+body,
+button,
+input,
+select {
   font-family: "Stint Ultra Extended", sans-serif;
   font-display: swap;
   font-weight: 800;
@@ -289,7 +340,10 @@ button {
   text-transform: uppercase;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   font-weight: 800;
 }
 
@@ -303,12 +357,14 @@ h1 {
   margin: 20px 0;
   padding: 0;
 }
+
 @media only screen and (max-width: 1080px) {
   h1 {
     font-size: 8vw;
     margin-bottom: 0;
   }
 }
+
 h2 {
   margin: 0;
   margin-bottom: -20px;
@@ -327,6 +383,7 @@ h2 {
   background: none;
   filter: brightness(1.1) contrast(1.1);
 }
+
 @media only screen and (max-width: 1080px) {
   h2 {
     font-size: 5.5vw;
@@ -345,13 +402,15 @@ h3 {
   letter-spacing: 0.3px;
   line-height: 2;
 }
+
 @media only screen and (max-width: 1080px) {
   h3 {
     font-size: 1rem;
   }
 }
 
-footer p, footer a {
+footer p,
+footer a {
   font-family: "Stint Ultra Extended", sans-serif;
   color: #ede2ee;
   font-size: 1rem;
@@ -360,8 +419,11 @@ footer p, footer a {
   margin: 0;
   text-wrap: balance;
 }
+
 @media only screen and (max-width: 1080px) {
-  footer p, footer a {
+
+  footer p,
+  footer a {
     font-size: 0.8rem;
   }
 }
@@ -371,11 +433,13 @@ footer p, footer a {
     opacity: 0;
     transform: scale(0);
   }
+
   to {
     opacity: 1;
     transform: scale(1);
   }
 }
+
 html {
   background: #282b2c;
 }
@@ -388,9 +452,21 @@ body {
   min-width: 375px;
 }
 
-header, main, footer {
+header,
+main,
+footer {
   background-color: rgba(40, 43, 44, 0.75);
   margin: 0;
+}
+
+.banner {
+  background-color: #ede2ee;
+}
+
+.banner p {
+  margin: 0;
+  padding: 10px;
+  font-size: 0.9rem;
 }
 
 header {
@@ -411,6 +487,7 @@ footer {
   padding: 20px;
   padding-bottom: 40px;
 }
+
 @media only screen and (max-width: 768px) {
   footer {
     padding: 20px;
@@ -433,13 +510,15 @@ main {
   gap: 15px;
   text-align: center;
 }
+
 @media only screen and (max-width: 1080px) {
   #city-selection {
     flex-direction: column;
   }
 }
 
-#cities, button {
+#cities,
+button {
   color: #282b2c;
   font-size: 1rem;
 }
@@ -450,19 +529,24 @@ button {
   padding: 5px 15px;
   transition: background-color 0.5s;
 }
+
 button:hover {
   background-color: rgba(161, 62, 149, 0.4);
   color: #ede2ee;
 }
-button.selected, button.selected:hover {
+
+button.selected,
+button.selected:hover {
   background-color: rgba(159, 201, 231, 0.2);
   color: #ede2ee;
   transition: background-color 1s;
 }
+
 @media only screen and (max-width: 1080px) {
   button {
     font-size: 0.9rem;
   }
+
   button:hover {
     background-color: #ede2ee;
     color: #282b2c;
@@ -474,9 +558,11 @@ button.selected, button.selected:hover {
   max-width: 1500px;
   margin-top: 20px;
 }
+
 #cities p {
   color: #ede2ee;
 }
+
 @media only screen and (max-width: 1080px) {
   #cities {
     width: 100%;
@@ -492,6 +578,7 @@ button.selected, button.selected:hover {
 button {
   margin: 5px;
 }
+
 @media only screen and (max-width: 1080px) {
   button {
     width: 100%;
@@ -499,11 +586,14 @@ button {
   }
 }
 
-#cities:hover, button:enabled:hover, a:hover {
+#cities:hover,
+button:enabled:hover,
+a:hover {
   cursor: pointer;
 }
 
-button:disabled, #cities:disabled {
+button:disabled,
+#cities:disabled {
   background-color: rgba(20, 32, 38, 0.15);
 }
 
@@ -536,6 +626,7 @@ h3 {
   background-color: #ede2ee;
   border-radius: 5px;
 }
+
 h3.error {
   bottom: 20px;
 }
@@ -551,7 +642,7 @@ h3.error {
   margin-bottom: 30px;
   border-radius: 50%;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   animation: 1s ease-in fadeInZoomOut;
   text-indent: 100%;
   white-space: nowrap;
@@ -562,7 +653,7 @@ h3.error {
 
 .default {
   -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
   background: rgba(255, 255, 255, 0.4);
   box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
   filter: invert(1) brightness(0.9);
@@ -573,26 +664,31 @@ h3.error {
     padding: 30px 20px;
     padding-top: 10px;
   }
+
   main {
     position: relative;
     min-height: 440px;
     padding-bottom: 0;
   }
+
   h3 {
     position: absolute;
     bottom: 30px;
     width: 90%;
     margin: auto 5%;
   }
+
   .pigeon-image {
     max-width: 300px;
     min-height: 300px;
     margin: 0 auto;
     margin-top: -20px;
   }
+
   .loader-overlay {
     top: -9px;
   }
+
   .loader-spinner {
     border: 155px solid #222222;
     border-top: 155px solid #222222cc;
